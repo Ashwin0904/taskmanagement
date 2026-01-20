@@ -1,0 +1,139 @@
+.tasklist-container {
+  padding: 30px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.tasklist-title {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 22px;
+}
+
+/* Grid layout */
+.tasklist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.task-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.task-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Top section */
+.task-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+/* Status */
+.status {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  background: #fff3cd;
+  color: #ff9800;
+  /* display: inline-block; */
+  align-items: center;
+  margin-bottom: 35px;
+ 
+}
+
+.status.completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+/* Priority */
+.priority {
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  align-items: center;
+  justify-content: center;
+  display: flex
+}
+
+.priority.high {
+  background: #fdecea;
+  color: #d32f2f;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.priority.medium {
+  background: #fff3cd;
+  color: #ff9800;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+.priority.low {
+  background: #e8f5e9;
+  color: #2e7d32;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+
+/* Content */
+.task-title {
+  margin: 10px 0 6px;
+  color: #222;
+  margin-top: auto;
+}
+
+.task-desc {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* Actions */
+.task-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.btn.complete {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.btn.delete {
+  background: #fdecea;
+  color: #d32f2f;
+}
+
+/* Empty state */
+.empty-text {
+  color: #888;
+  font-size: 14px;
+}
